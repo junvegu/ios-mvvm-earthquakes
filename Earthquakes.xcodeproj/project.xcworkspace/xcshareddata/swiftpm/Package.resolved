@@ -1,0 +1,24 @@
+{
+  "originHash" : "0f205281a0aa0393900da7fe4c79f93f9adbea49991e810bfcaa2156ffa918e1",
+  "pins" : [
+    {
+      "identity" : "ios-dodada",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/junvegu/ios-dodada.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "4a86546ce3cb61b0e70d5ae6acb68ce12fc09f78"
+      }
+    },
+    {
+      "identity" : "keychainaccess",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/kishikawakatsumi/KeychainAccess",
+      "state" : {
+        "branch" : "master",
+        "revision" : "e0c7eebc5a4465a3c4680764f26b7a61f567cdaf"
+      }
+    }
+  ],
+  "version" : 3
+}
