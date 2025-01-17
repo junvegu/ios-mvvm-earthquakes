@@ -16,7 +16,7 @@ class AuthRepositoryImpl: AuthRepository {
     
     private let dataSource: AuthDataSource
 
-    init(dataSource: AuthDataSource = AuthDataSourceImpl()) {
+    init(dataSource: AuthDataSource) {
         self.dataSource = dataSource
     }
 

@@ -13,7 +13,7 @@ protocol AuthDataSource {
     func getUser(email: String) async throws -> AuthDataRaw?
 }
 
-class AuthDataSourceImpl: AuthDataSource {
+class AuthLocalDataSource: AuthDataSource {
     
     private let keychainManager: KeychainManager
     

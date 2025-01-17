@@ -1,6 +1,15 @@
 {
-  "originHash" : "0f205281a0aa0393900da7fe4c79f93f9adbea49991e810bfcaa2156ffa918e1",
+  "originHash" : "0df3076338b42dcf5f1168080ebc2b3dc8f29e23960626bbefbaaf7ace539f0d",
   "pins" : [
+    {
+      "identity" : "factory",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/hmlongco/Factory",
+      "state" : {
+        "revision" : "fb04a8918848e413d3921d346a23bae7f81088d9",
+        "version" : "2.4.3"
+      }
+    },
     {
       "identity" : "ios-dodada",
       "kind" : "remoteSourceControl",
