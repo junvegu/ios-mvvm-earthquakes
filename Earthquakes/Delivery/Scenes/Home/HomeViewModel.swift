@@ -22,7 +22,6 @@ class HomeViewModel: ObservableObject, ViewModel {
         let loadTrigger: AnyPublisher<Void, Never>
         let reloadTrigger: AnyPublisher<Void, Never>
         let loadMoreTrigger: AnyPublisher<Void, Never>
-        let selectEarthquakeTrigger: AnyPublisher<IndexPath, Never>
     }
     
     // MARK: - Output
@@ -41,11 +40,21 @@ class HomeViewModel: ObservableObject, ViewModel {
     func transform(_ input: Input, cancelBag: CancelBag) -> Output {
         let output = Output()
         
+        
+        let reloadWithReset = input.reloadTrigger
+               .handleEvents(receiveOutput: { _ in
+                   output.earthquakes = [] // Reset list
+                   output.isEmpty = false
+               })
+               .eraseToAnyPublisher()
+        
         let config = PageFetchConfig(
             initialLoadTrigger: input.loadTrigger,
-            reloadTrigger: input.reloadTrigger,
+            reloadTrigger: reloadWithReset,
             loadMoreTrigger: input.loadMoreTrigger
         ) { page in
+            
+            
             self.getEarthquakesUseCase.execute(
                 startDate: output.startDate,
                 endDate: output.endDate,
@@ -55,8 +64,7 @@ class HomeViewModel: ObservableObject, ViewModel {
         }
         
         let (page, error, isLoading, isReloading, isLoadingMore) = fetchPage(config: config).destructured
-        
-        
+     
         page
             .map { $0.items }
             .receive(on: DispatchQueue.main)

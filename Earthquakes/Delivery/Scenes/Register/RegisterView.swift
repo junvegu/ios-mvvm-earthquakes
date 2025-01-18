@@ -63,6 +63,7 @@ struct RegisterView: View {
             .padding()
         }
         .navigationTitle("Register")
+        .navigationBarTitleDisplayMode(.inline)
         .alert(isPresented: $output.alert.isShowing) {
             Alert(
                 title: Text(output.alert.title),

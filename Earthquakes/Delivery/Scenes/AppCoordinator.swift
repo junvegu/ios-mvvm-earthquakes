@@ -11,9 +11,8 @@ import SwiftUI
 
 class NavigationCoordinator: ObservableObject {
     @Published var path = NavigationPath()
-    @Published var isAuthenticated: Bool
     @Published var selectedEarthquake: Earthquake?
-    
+    @Published var isAuthenticated: Bool
     
     init() {
         self.isAuthenticated = UserDefaultsManager.shared.isLoggedIn
@@ -44,12 +43,17 @@ class NavigationCoordinator: ObservableObject {
         path = NavigationPath()
     }
     
-    func replaceStack(with destination: Destination) {
-        path = NavigationPath()
-        push(destination)
-    }
+ 
     
-    func updateAuthentication(_ status: Bool) {
-        UserDefaultsManager.shared.isLoggedIn = status
-    }
+    func replaceStack(with destination: Destination) {
+            path = NavigationPath() // Clears stack
+            DispatchQueue.main.async {
+                self.path.append(destination) // Navigates to login after logout
+            }
+        }
+
+        func updateAuthentication(_ status: Bool) {
+            UserDefaultsManager.shared.isLoggedIn = status
+            isAuthenticated = status // Triggers the `didSet` logic
+        }
 }

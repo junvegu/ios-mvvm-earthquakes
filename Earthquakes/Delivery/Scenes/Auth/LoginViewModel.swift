@@ -85,7 +85,7 @@ class LoginViewModel: ObservableObject, ViewModel {
                                            isShowing: true)
                 output.alert = message
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
-                    self.coordinator?.replaceStack(with: .home)
+                    self.coordinator?.updateAuthentication(true)
                 }
             })
             .store(in: cancelBag)

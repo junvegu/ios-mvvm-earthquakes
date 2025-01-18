@@ -83,6 +83,7 @@
 		ADDCB0722D3B352B00E6E7C2 /* MagnitudeBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0712D3B352B00E6E7C2 /* MagnitudeBadge.swift */; };
 		ADDCB0742D3B3B5900E6E7C2 /* MagnitudeCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0732D3B3B5900E6E7C2 /* MagnitudeCategory.swift */; };
 		ADDCB0762D3B3F5B00E6E7C2 /* EarthquakesPinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0752D3B3F5B00E6E7C2 /* EarthquakesPinView.swift */; };
+		ADDCB0782D3B435B00E6E7C2 /* CustomDatePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0772D3B435B00E6E7C2 /* CustomDatePicker.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -178,6 +179,7 @@
 		ADDCB0712D3B352B00E6E7C2 /* MagnitudeBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagnitudeBadge.swift; sourceTree = "<group>"; };
 		ADDCB0732D3B3B5900E6E7C2 /* MagnitudeCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagnitudeCategory.swift; sourceTree = "<group>"; };
 		ADDCB0752D3B3F5B00E6E7C2 /* EarthquakesPinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakesPinView.swift; sourceTree = "<group>"; };
+		ADDCB0772D3B435B00E6E7C2 /* CustomDatePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDatePicker.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -493,6 +495,7 @@
 		ADDCB0392D39C9F100E6E7C2 /* Home */ = {
 			isa = PBXGroup;
 			children = (
+				ADDCB0772D3B435B00E6E7C2 /* CustomDatePicker.swift */,
 				ADDCB03A2D39C9FB00E6E7C2 /* HomeView.swift */,
 				ADDCB0602D3AD56300E6E7C2 /* HomeViewModel.swift */,
 				ADDCB0622D3ADBD800E6E7C2 /* EarthquakeCardView.swift */,
@@ -756,6 +759,7 @@
 				ADDCB0612D3AD56300E6E7C2 /* HomeViewModel.swift in Sources */,
 				AD1E04702D395A4500E00CFC /* AuthError.swift in Sources */,
 				ADDCB0692D3ADFFF00E6E7C2 /* ActivityIndicatorView.swift in Sources */,
+				ADDCB0782D3B435B00E6E7C2 /* CustomDatePicker.swift in Sources */,
 				ADDCB0672D3ADFDF00E6E7C2 /* LoadingView.swift in Sources */,
 				ADDCB0302D39C55C00E6E7C2 /* CustomPasswordField.swift in Sources */,
 				ADDCB01F2D39B50200E6E7C2 /* Observable.swift in Sources */,

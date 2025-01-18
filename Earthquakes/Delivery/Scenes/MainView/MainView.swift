@@ -14,7 +14,7 @@ struct MainView: View {
 
     var body: some View {
         NavigationStack(path: $coordinator.path) {
-            VStack {
+            Group {
                 if coordinator.isAuthenticated {
                     HomeBuilder.makeScreen()
                 } else {
@@ -37,12 +37,11 @@ struct MainView: View {
             }
         }
         .environmentObject(coordinator)
+        
         .navigationBarColor(
-            backgroundColor: UIColor.init(Color.primary.swiftUIColor),
-            titleColor: UIColor.white,
+            backgroundColor: UIColor.white,
+            titleColor:  UIColor.init(Color.primary.swiftUIColor),
             backButtonColor: UIColor.white
-        ).tint(.white)
-
-
+        ).tint(Color.primary.swiftUIColor)
     }
 }

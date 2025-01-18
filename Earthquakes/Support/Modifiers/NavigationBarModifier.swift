@@ -14,7 +14,7 @@ struct NavigationBarModifier: ViewModifier {
         appearance.configureWithOpaqueBackground()
         appearance.backgroundColor = backgroundColor
         let customFont = UIFont(name: "Quicksand-Bold", size: 18) ?? UIFont.systemFont(ofSize: 18, weight: .bold)
-        appearance.titleTextAttributes = [.foregroundColor: UIColor.white, .font: customFont]
+        appearance.titleTextAttributes = [.foregroundColor: UIColor.init(Color.primary.swiftUIColor), .font: customFont]
         appearance.largeTitleTextAttributes = [.foregroundColor: UIColor.white, .font: customFont]
 
         

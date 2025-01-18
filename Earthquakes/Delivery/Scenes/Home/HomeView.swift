@@ -23,17 +23,19 @@ struct HomeView: View {
     @StateObject var cancelBag: CancelBag
     @StateObject var triggers: Triggers
     @State private var selectedEarthquake: Earthquake?
+    @EnvironmentObject var coordinator: NavigationCoordinator
 
     var body: some View {
         let earthquakes = output.earthquakes.enumerated().map { $0 }
 
         return LoadingView(isShowing: $output.isLoading, text: .constant("")) {
             VStack {
-                dateFilters
+                DatePickerView(output: output, triggers: triggers)
+
+
                 List(earthquakes, id: \.element.id) { index, product in
                     Button(action: {
                         selectedEarthquake = product
-                        self.triggers.select.send(IndexPath(row: index, section: 0))
                     }) {
                        EarthquakeCardView(earthquake: product)
                     }.onAppear {
@@ -46,8 +48,18 @@ struct HomeView: View {
                 }).listStyle(.plain)
 
             }
-            .navigationTitle("Register")
+            .navigationTitle("Earthquakes")
             .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button(action: {
+                        coordinator.updateAuthentication(false)
+                    }) {
+                        Text("Logout")
+                            .apply(token: .callOut)
+                    }
+                }
+            }
         }
         .alert(isPresented: $output.alert.isShowing) {
             Alert(
@@ -74,7 +86,9 @@ struct HomeView: View {
                     displayedComponents: .date
                 )
                 .onChange(of: output.startDate) { oldValue, newValue in
-                    triggers.reload.send(())
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+                                   triggers.reload.send(())
+                               }
                 }
 
                 DatePicker(
@@ -83,7 +97,9 @@ struct HomeView: View {
                     displayedComponents: .date
                 )
                 .onChange(of: output.endDate) { oldValue, newValue in
-                    triggers.reload.send(())
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+                                    triggers.reload.send(())
+                                }
                 }
             }
             .apply(token: .callOut, weight: .bold)
@@ -100,9 +116,7 @@ struct HomeView: View {
         let input = HomeViewModel.Input(
             loadTrigger: triggers.load.eraseToAnyPublisher(),
             reloadTrigger: triggers.reload.eraseToAnyPublisher(),
-            loadMoreTrigger: triggers.loadMore.eraseToAnyPublisher(),
-            selectEarthquakeTrigger: triggers.select.eraseToAnyPublisher()
-            
+            loadMoreTrigger: triggers.loadMore.eraseToAnyPublisher()
         )
         
         let output = viewModel.transform(input, cancelBag: cancelBag)
