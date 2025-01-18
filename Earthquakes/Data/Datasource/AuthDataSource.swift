@@ -17,7 +17,7 @@ class AuthLocalDataSource: AuthDataSource {
     
     private let keychainManager: KeychainManager
     
-    init(keychainManager: KeychainManager = KeychainManagerDefault(service: "com.acl.earthquakes")) {
+    init(keychainManager: KeychainManager = KeychainManagerDefault.shared) {
         self.keychainManager = keychainManager
     }
     
@@ -27,7 +27,7 @@ class AuthLocalDataSource: AuthDataSource {
         do {
             try keychainManager.set(userData, key: user.email)
         } catch {
-            throw AuthError.failedToSaveUser
+            throw AuthError.failedToSaveUser.asNSError
         }
     }
     
@@ -42,11 +42,14 @@ class AuthLocalDataSource: AuthDataSource {
                         lastName: userDetails[2],
                         password: userDetails[3]
                     )
+                } else {
+                    throw AuthError.failedToFetchUser.asNSError
                 }
+            } else {
+                return nil
             }
-            throw AuthError.userNotFound
         } catch {
-            throw AuthError.failedToFetchUser
+            throw AuthError.failedToFetchUser.asNSError
         }
     }
 }

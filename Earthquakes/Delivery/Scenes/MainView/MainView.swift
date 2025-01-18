@@ -16,7 +16,7 @@ struct MainView: View {
         NavigationStack(path: $coordinator.path) {
             VStack {
                 if coordinator.isAuthenticated {
-                    HomeView()
+                    HomeBuilder.makeScreen()
                 } else {
                     LoginBuilder.makeLoginScreen()
                 }
@@ -26,11 +26,11 @@ struct MainView: View {
                 case .login:
                     LoginBuilder.makeLoginScreen()
                 case .register:
-                    RegisterView()
+                    RegisterBuilder.makeScreen()
                 case .home:
-                    HomeView()
+                    HomeBuilder.makeScreen()
                 case .earthquakesDetail:
-                    EarthquakesDetailView()
+                    EmptyView()
                 case .profile:
                     ProfileView()
                 }

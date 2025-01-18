@@ -15,10 +15,11 @@ protocol KeychainManager {
 }
 
 class KeychainManagerDefault: KeychainManager {
+    static let shared = KeychainManagerDefault()
     private let keychain: Keychain
 
-    init(service: String) {
-        self.keychain = Keychain(service: service)
+    init() {
+        self.keychain = Keychain(service: "com.jquevedo.acl.earthquakes")
     }
 
     func set(_ value: String, key: String) throws {

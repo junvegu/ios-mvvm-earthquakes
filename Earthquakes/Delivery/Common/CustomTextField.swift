@@ -14,7 +14,8 @@ struct CustomTextField: View {
     let placeholder: String
     @Binding var text: String
     var keyboardType: UIKeyboardType = .default
-
+    var errorMessage: String?
+    
     var body: some View {
         VStack(alignment: .leading, spacing: .xSmall) {
             Text(label)
@@ -27,6 +28,13 @@ struct CustomTextField: View {
                 .autocapitalization(.none)
                 .keyboardType(keyboardType)
                 .apply(token: .callOut, weight: .regular)
+            
+            if let errorMessage = errorMessage, !errorMessage.isEmpty {
+                Text(errorMessage)
+                    .foregroundColor(.red)
+                    .font(.caption)
+                    .padding(.top, 4)
+            }
         }
     }
 }

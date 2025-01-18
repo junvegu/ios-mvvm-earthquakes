@@ -22,11 +22,6 @@ struct LoginView: View {
     @StateObject var cancelBag: CancelBag
     @StateObject var triggers: Triggers
     
-    
-    @State private var email: String = ""
-    @State private var password: String = ""
-    @State private var isPasswordVisible: Bool = false
-    
     var body: some View {
         VStack(spacing: .medium) {
             Spacer()
@@ -34,14 +29,24 @@ struct LoginView: View {
             WelcomeHeaderView
             
             FormContentView
-           
+            
             Spacer()
             
             FooterContentView
-
+            
             Spacer(minLength: .large)
         }
         .padding()
+        .alert(isPresented: $output.alert.isShowing) {
+            Alert(
+                title: Text(output.alert.title),
+                message: Text(output.alert.message),
+                dismissButton: .default(Text("OK"))
+            )
+        }
+        .onAppear {
+            viewModel.coordinator = coordinator 
+        }
     }
     
     
@@ -58,10 +63,11 @@ struct LoginView: View {
                         .stroke(Color.primary.swiftUIColor, lineWidth: .xxSmall)
                 )
 
-            Text("Welcome to Earhquakes!")
+            Text("Welcome to Earhtquakes App!")
+                .multilineTextAlignment(.center)
                 .apply(token: .title1, weight: .bold)
             
-            Text("Keep your data safe")
+            Text("Stay informed about earthquakes")
                 .apply(token: .headline, weight: .regular)
         }
     }
@@ -71,20 +77,25 @@ struct LoginView: View {
         VStack (spacing: .medium) {
             CustomTextField(
                 label: "Email",
-                placeholder: "janedoe@gmail.com",
-                text: $email,
-                keyboardType: .emailAddress
+                placeholder: "sabrina@example.com",
+                text: $input.email,
+                keyboardType: .emailAddress,
+                errorMessage: output.emailValidationMessage
             )
+            .accessibilityIdentifier("userTextField")
             
             CustomPasswordField(
                 label: "Password",
-                text: $password
+                text: $input.password,
+                errorMessage: output.passwordValidationMessage
             )
+            .accessibilityIdentifier("passwordTextField")
             
             DDDButton("Login") {
-                
+                triggers.login.send(())
             }
-            .disabled(output.isLoginEnabled)
+            .disabled(!output.isLoginEnabled)
+            .accessibilityIdentifier("loginButton")
         }
     }
     

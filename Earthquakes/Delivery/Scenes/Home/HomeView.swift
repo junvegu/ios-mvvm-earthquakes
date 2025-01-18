@@ -7,54 +7,114 @@
 
 import Foundation
 import Dodada
-import Foundation
 import SwiftUI
-
-struct Earthquake: Identifiable, Hashable {
-    let id: String
-    let magnitude: Double
-    let location: String
-    let date: Date
-}
+import Combine
 
 struct HomeView: View {
-    @EnvironmentObject var coordinator: NavigationCoordinator // ✅ Now uses @EnvironmentObject
-      let earthquakes = [
-          Earthquake(id: "1", magnitude: 6.5, location: "California", date: Date()),
-          Earthquake(id: "2", magnitude: 5.8, location: "Japan", date: Date()),
-          Earthquake(id: "3", magnitude: 7.2, location: "Chile", date: Date())
-      ]
+    final class Triggers: ObservableObject {
+        var load = PassthroughSubject<Void, Never>()
+        var reload = PassthroughSubject<Void, Never>()
+        var loadMore = PassthroughSubject<Void, Never>()
+        var select = PassthroughSubject<IndexPath, Never>()
+    }
+    
+    @StateObject var viewModel: HomeViewModel
+    @StateObject var output: HomeViewModel.Output
+    @StateObject var cancelBag: CancelBag
+    @StateObject var triggers: Triggers
+    @State private var selectedEarthquake: Earthquake?
 
-      var body: some View {
-          VStack {
-              Text("Home")
-                  .font(.largeTitle)
+    var body: some View {
+        let earthquakes = output.earthquakes.enumerated().map { $0 }
 
-              List(earthquakes) { earthquake in
-                  Button(action: {
-                      coordinator.push(.earthquakesDetail, earthquake: earthquake)
-                  }) {
-                      VStack(alignment: .leading) {
-                          Text("\(earthquake.location)")
-                              .font(.headline)
-                          Text("Magnitude: \(earthquake.magnitude, specifier: "%.1f")")
-                              .font(.subheadline)
-                      }
-                  }
-              }
+        return LoadingView(isShowing: $output.isLoading, text: .constant("")) {
+            VStack {
+                dateFilters
+                List(earthquakes, id: \.element.id) { index, product in
+                    Button(action: {
+                        selectedEarthquake = product
+                        self.triggers.select.send(IndexPath(row: index, section: 0))
+                    }) {
+                       EarthquakeCardView(earthquake: product)
+                    }.onAppear {
+                        if index == earthquakes.count - 1 {
+                            self.triggers.loadMore.send(())
+                        }
+                    }
+                }.refreshable(action: {
+                    self.triggers.reload.send(())
+                }).listStyle(.plain)
 
-              Button("Go to Profile") {
-                  coordinator.push(.profile)
-              }
-              .buttonStyle(.bordered)
-              .padding()
+            }
+            .navigationTitle("Register")
+            .navigationBarTitleDisplayMode(.inline)
+        }
+        .alert(isPresented: $output.alert.isShowing) {
+            Alert(
+                title: Text(output.alert.title),
+                message: Text(output.alert.message),
+                dismissButton: .default(Text("OK"))
+            )
+        }
+        .sheet(item: $selectedEarthquake) { quake in
+            EarthquakeDetailView(earthquake: quake)
+        }
+        .onLoad {
+            triggers.load.send(())
+        }
+    
+    }
 
-              Button("Logout") {
-                  coordinator.updateAuthentication(false)
-                  coordinator.replaceStack(with: .login)
-              }
-              .buttonStyle(.borderedProminent)
-              .padding()
-          }
-      }
+    private var dateFilters: some View {
+        VStack {
+            HStack {
+                DatePicker(
+                    "Start Date",
+                    selection: $output.startDate,
+                    displayedComponents: .date
+                )
+                .onChange(of: output.startDate) { oldValue, newValue in
+                    triggers.reload.send(())
+                }
+
+                DatePicker(
+                    "End Date",
+                    selection: $output.endDate,
+                    displayedComponents: .date
+                )
+                .onChange(of: output.endDate) { oldValue, newValue in
+                    triggers.reload.send(())
+                }
+            }
+            .apply(token: .callOut, weight: .bold)
+            .padding()
+        }
+    }
+
+ 
+    
+    init(viewModel: HomeViewModel) {
+        let triggers = Triggers()
+        let cancelBag = CancelBag()
+        
+        let input = HomeViewModel.Input(
+            loadTrigger: triggers.load.eraseToAnyPublisher(),
+            reloadTrigger: triggers.reload.eraseToAnyPublisher(),
+            loadMoreTrigger: triggers.loadMore.eraseToAnyPublisher(),
+            selectEarthquakeTrigger: triggers.select.eraseToAnyPublisher()
+            
+        )
+        
+        let output = viewModel.transform(input, cancelBag: cancelBag)
+        
+        self._viewModel = StateObject(wrappedValue: viewModel)
+        self._output = StateObject(wrappedValue: output)
+        self._cancelBag = StateObject(wrappedValue: cancelBag)
+        self._triggers = StateObject(wrappedValue: triggers)
+    }
+}
+
+
+#Preview {
+    HomeView(viewModel: DependencyManager.shared.provideHomeViewModel())
 }

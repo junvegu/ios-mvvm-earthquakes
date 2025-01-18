@@ -11,7 +11,8 @@ import Combine
 class LoginViewModel: ObservableObject, ViewModel {
     
     private let login: LoginUseCase
-    
+    var coordinator: NavigationCoordinator?  // Injected from View
+
     init(login: LoginUseCase) {
         self.login = login
     }
@@ -54,7 +55,7 @@ class LoginViewModel: ObservableObject, ViewModel {
         let passwordValidation = Publishers
             .CombineLatest(input.$password, input.loginTrigger)
             .map { $0.0 }
-            .map(PasswordValidator.validate(_:))
+            .map(EmptyValidation.validate(_:))
         
         passwordValidation
             .asDriver()
@@ -83,6 +84,9 @@ class LoginViewModel: ObservableObject, ViewModel {
                                            message: "Hello \(input.email). Welcome to the app!",
                                            isShowing: true)
                 output.alert = message
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                    self.coordinator?.replaceStack(with: .home)
+                }
             })
             .store(in: cancelBag)
         

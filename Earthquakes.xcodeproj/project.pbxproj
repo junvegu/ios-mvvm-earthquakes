@@ -29,7 +29,6 @@
 		AD1E04822D39806100E00CFC /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD1E04812D39806100E00CFC /* LoginView.swift */; };
 		AD2844062D39870D009431F1 /* EarthquakesTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2844052D39870D009431F1 /* EarthquakesTheme.swift */; };
 		AD2844092D398763009431F1 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AD2844082D398763009431F1 /* Colors.xcassets */; };
-		AD28440D2D399646009431F1 /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD28440C2D399646009431F1 /* ViewModel.swift */; };
 		AD28440F2D399691009431F1 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD28440E2D399691009431F1 /* LoginViewModel.swift */; };
 		AD2844122D3996E5009431F1 /* Factory in Frameworks */ = {isa = PBXBuildFile; productRef = AD2844112D3996E5009431F1 /* Factory */; };
 		AD2844172D39994F009431F1 /* ValidationResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2844162D39994F009431F1 /* ValidationResult.swift */; };
@@ -39,6 +38,51 @@
 		AD28441F2D3999B9009431F1 /* NameValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD28441E2D3999B9009431F1 /* NameValidator.swift */; };
 		AD2844212D399BDF009431F1 /* AlertMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2844202D399BDF009431F1 /* AlertMessage.swift */; };
 		AD2844242D399DCE009431F1 /* Driver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2844232D399DCE009431F1 /* Driver.swift */; };
+		ADDCB01F2D39B50200E6E7C2 /* Observable.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB01E2D39B50200E6E7C2 /* Observable.swift */; };
+		ADDCB0212D39B52C00E6E7C2 /* Publisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0202D39B52C00E6E7C2 /* Publisher.swift */; };
+		ADDCB0222D39B69600E6E7C2 /* ErrorTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB00B2D39B3A900E6E7C2 /* ErrorTracker.swift */; };
+		ADDCB0232D39B69600E6E7C2 /* LoadingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0082D39B3A900E6E7C2 /* LoadingState.swift */; };
+		ADDCB0242D39B69600E6E7C2 /* ViewModel+FetchList.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB00E2D39B3A900E6E7C2 /* ViewModel+FetchList.swift */; };
+		ADDCB0252D39B69600E6E7C2 /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0072D39B3A900E6E7C2 /* ViewModel.swift */; };
+		ADDCB0262D39B69600E6E7C2 /* CancelBag.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0092D39B3A900E6E7C2 /* CancelBag.swift */; };
+		ADDCB0272D39B69600E6E7C2 /* PagingInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0112D39B3A900E6E7C2 /* PagingInfo.swift */; };
+		ADDCB0282D39B69600E6E7C2 /* ViewModel+FetchPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB00F2D39B3A900E6E7C2 /* ViewModel+FetchPage.swift */; };
+		ADDCB0292D39B69600E6E7C2 /* ViewModel+FetchItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB00D2D39B3A900E6E7C2 /* ViewModel+FetchItem.swift */; };
+		ADDCB02A2D39B69600E6E7C2 /* GenericSubscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB00A2D39B3A900E6E7C2 /* GenericSubscriber.swift */; };
+		ADDCB02B2D39B69600E6E7C2 /* ActivityIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB00C2D39B3A900E6E7C2 /* ActivityIndicator.swift */; };
+		ADDCB02C2D39B69600E6E7C2 /* Bindable.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0102D39B3A900E6E7C2 /* Bindable.swift */; };
+		ADDCB02E2D39C53900E6E7C2 /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB02D2D39C53900E6E7C2 /* CustomTextField.swift */; };
+		ADDCB0302D39C55C00E6E7C2 /* CustomPasswordField.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB02F2D39C55C00E6E7C2 /* CustomPasswordField.swift */; };
+		ADDCB0332D39C75F00E6E7C2 /* DI.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0322D39C75F00E6E7C2 /* DI.swift */; };
+		ADDCB0352D39C8B600E6E7C2 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0342D39C8B600E6E7C2 /* AppCoordinator.swift */; };
+		ADDCB0372D39C8E000E6E7C2 /* LoginBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0362D39C8E000E6E7C2 /* LoginBuilder.swift */; };
+		ADDCB03B2D39C9FB00E6E7C2 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB03A2D39C9FB00E6E7C2 /* HomeView.swift */; };
+		ADDCB03E2D3A117B00E6E7C2 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB03D2D3A117A00E6E7C2 /* MainView.swift */; };
+		ADDCB0412D3A118F00E6E7C2 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0402D3A118F00E6E7C2 /* RegisterView.swift */; };
+		ADDCB0442D3A11B100E6E7C2 /* EarthquakesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0432D3A11B100E6E7C2 /* EarthquakesDetailView.swift */; };
+		ADDCB0472D3A121000E6E7C2 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0462D3A121000E6E7C2 /* ProfileView.swift */; };
+		ADDCB04A2D3A1D5200E6E7C2 /* NavigationBarModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0492D3A1D5200E6E7C2 /* NavigationBarModifier.swift */; };
+		ADDCB04C2D3A22F300E6E7C2 /* EmptyValidation.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB04B2D3A22F300E6E7C2 /* EmptyValidation.swift */; };
+		ADDCB04E2D3A2AFF00E6E7C2 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB04D2D3A2AFF00E6E7C2 /* RegisterViewModel.swift */; };
+		ADDCB0502D3A2DF400E6E7C2 /* RegisterBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB04F2D3A2DF400E6E7C2 /* RegisterBuilder.swift */; };
+		ADDCB0532D3A3AEB00E6E7C2 /* ApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0522D3A3AEB00E6E7C2 /* ApiClient.swift */; };
+		ADDCB0552D3A3B0A00E6E7C2 /* EarthquakeDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0542D3A3B0A00E6E7C2 /* EarthquakeDataSource.swift */; };
+		ADDCB0572D3A3B4C00E6E7C2 /* EarthquakeDataRaw.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0562D3A3B4C00E6E7C2 /* EarthquakeDataRaw.swift */; };
+		ADDCB0592D3A3BB900E6E7C2 /* Earthquake.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0582D3A3BB900E6E7C2 /* Earthquake.swift */; };
+		ADDCB05B2D3A3BD500E6E7C2 /* EarthquakeMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB05A2D3A3BD500E6E7C2 /* EarthquakeMapper.swift */; };
+		ADDCB05D2D3A3C7800E6E7C2 /* EarthquakeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB05C2D3A3C7800E6E7C2 /* EarthquakeRepository.swift */; };
+		ADDCB05F2D3A3CD600E6E7C2 /* GetEarthquakesUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB05E2D3A3CD600E6E7C2 /* GetEarthquakesUseCase.swift */; };
+		ADDCB0612D3AD56300E6E7C2 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0602D3AD56300E6E7C2 /* HomeViewModel.swift */; };
+		ADDCB0632D3ADBD800E6E7C2 /* EarthquakeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0622D3ADBD800E6E7C2 /* EarthquakeCardView.swift */; };
+		ADDCB0652D3ADD8F00E6E7C2 /* HomeBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0642D3ADD8F00E6E7C2 /* HomeBuilder.swift */; };
+		ADDCB0672D3ADFDF00E6E7C2 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0662D3ADFDF00E6E7C2 /* LoadingView.swift */; };
+		ADDCB0692D3ADFFF00E6E7C2 /* ActivityIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0682D3ADFFF00E6E7C2 /* ActivityIndicatorView.swift */; };
+		ADDCB06B2D3AE0A400E6E7C2 /* ViewDidLoadModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB06A2D3AE0A400E6E7C2 /* ViewDidLoadModifier.swift */; };
+		ADDCB06E2D3B24AE00E6E7C2 /* ESPullToRefresh in Frameworks */ = {isa = PBXBuildFile; productRef = ADDCB06D2D3B24AE00E6E7C2 /* ESPullToRefresh */; };
+		ADDCB0702D3B350E00E6E7C2 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB06F2D3B350E00E6E7C2 /* MapView.swift */; };
+		ADDCB0722D3B352B00E6E7C2 /* MagnitudeBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0712D3B352B00E6E7C2 /* MagnitudeBadge.swift */; };
+		ADDCB0742D3B3B5900E6E7C2 /* MagnitudeCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0732D3B3B5900E6E7C2 /* MagnitudeCategory.swift */; };
+		ADDCB0762D3B3F5B00E6E7C2 /* EarthquakesPinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0752D3B3F5B00E6E7C2 /* EarthquakesPinView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -82,7 +126,6 @@
 		AD1E04812D39806100E00CFC /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		AD2844052D39870D009431F1 /* EarthquakesTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakesTheme.swift; sourceTree = "<group>"; };
 		AD2844082D398763009431F1 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
-		AD28440C2D399646009431F1 /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
 		AD28440E2D399691009431F1 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
 		AD2844162D39994F009431F1 /* ValidationResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidationResult.swift; sourceTree = "<group>"; };
 		AD2844182D39996C009431F1 /* ValidationError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidationError.swift; sourceTree = "<group>"; };
@@ -91,6 +134,50 @@
 		AD28441E2D3999B9009431F1 /* NameValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameValidator.swift; sourceTree = "<group>"; };
 		AD2844202D399BDF009431F1 /* AlertMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertMessage.swift; sourceTree = "<group>"; };
 		AD2844232D399DCE009431F1 /* Driver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Driver.swift; sourceTree = "<group>"; };
+		ADDCB0072D39B3A900E6E7C2 /* ViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		ADDCB0082D39B3A900E6E7C2 /* LoadingState.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoadingState.swift; sourceTree = "<group>"; };
+		ADDCB0092D39B3A900E6E7C2 /* CancelBag.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CancelBag.swift; sourceTree = "<group>"; };
+		ADDCB00A2D39B3A900E6E7C2 /* GenericSubscriber.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GenericSubscriber.swift; sourceTree = "<group>"; };
+		ADDCB00B2D39B3A900E6E7C2 /* ErrorTracker.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ErrorTracker.swift; sourceTree = "<group>"; };
+		ADDCB00C2D39B3A900E6E7C2 /* ActivityIndicator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ActivityIndicator.swift; sourceTree = "<group>"; };
+		ADDCB00D2D39B3A900E6E7C2 /* ViewModel+FetchItem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "ViewModel+FetchItem.swift"; sourceTree = "<group>"; };
+		ADDCB00E2D39B3A900E6E7C2 /* ViewModel+FetchList.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "ViewModel+FetchList.swift"; sourceTree = "<group>"; };
+		ADDCB00F2D39B3A900E6E7C2 /* ViewModel+FetchPage.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "ViewModel+FetchPage.swift"; sourceTree = "<group>"; };
+		ADDCB0102D39B3A900E6E7C2 /* Bindable.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Bindable.swift; sourceTree = "<group>"; };
+		ADDCB0112D39B3A900E6E7C2 /* PagingInfo.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PagingInfo.swift; sourceTree = "<group>"; };
+		ADDCB01E2D39B50200E6E7C2 /* Observable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Observable.swift; sourceTree = "<group>"; };
+		ADDCB0202D39B52C00E6E7C2 /* Publisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Publisher.swift; sourceTree = "<group>"; };
+		ADDCB02D2D39C53900E6E7C2 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTextField.swift; sourceTree = "<group>"; };
+		ADDCB02F2D39C55C00E6E7C2 /* CustomPasswordField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomPasswordField.swift; sourceTree = "<group>"; };
+		ADDCB0322D39C75F00E6E7C2 /* DI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DI.swift; sourceTree = "<group>"; };
+		ADDCB0342D39C8B600E6E7C2 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		ADDCB0362D39C8E000E6E7C2 /* LoginBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginBuilder.swift; sourceTree = "<group>"; };
+		ADDCB03A2D39C9FB00E6E7C2 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		ADDCB03D2D3A117A00E6E7C2 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		ADDCB0402D3A118F00E6E7C2 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		ADDCB0432D3A11B100E6E7C2 /* EarthquakesDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakesDetailView.swift; sourceTree = "<group>"; };
+		ADDCB0462D3A121000E6E7C2 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		ADDCB0492D3A1D5200E6E7C2 /* NavigationBarModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationBarModifier.swift; sourceTree = "<group>"; };
+		ADDCB04B2D3A22F300E6E7C2 /* EmptyValidation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyValidation.swift; sourceTree = "<group>"; };
+		ADDCB04D2D3A2AFF00E6E7C2 /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
+		ADDCB04F2D3A2DF400E6E7C2 /* RegisterBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterBuilder.swift; sourceTree = "<group>"; };
+		ADDCB0522D3A3AEB00E6E7C2 /* ApiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiClient.swift; sourceTree = "<group>"; };
+		ADDCB0542D3A3B0A00E6E7C2 /* EarthquakeDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeDataSource.swift; sourceTree = "<group>"; };
+		ADDCB0562D3A3B4C00E6E7C2 /* EarthquakeDataRaw.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeDataRaw.swift; sourceTree = "<group>"; };
+		ADDCB0582D3A3BB900E6E7C2 /* Earthquake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Earthquake.swift; sourceTree = "<group>"; };
+		ADDCB05A2D3A3BD500E6E7C2 /* EarthquakeMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeMapper.swift; sourceTree = "<group>"; };
+		ADDCB05C2D3A3C7800E6E7C2 /* EarthquakeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeRepository.swift; sourceTree = "<group>"; };
+		ADDCB05E2D3A3CD600E6E7C2 /* GetEarthquakesUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetEarthquakesUseCase.swift; sourceTree = "<group>"; };
+		ADDCB0602D3AD56300E6E7C2 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		ADDCB0622D3ADBD800E6E7C2 /* EarthquakeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeCardView.swift; sourceTree = "<group>"; };
+		ADDCB0642D3ADD8F00E6E7C2 /* HomeBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeBuilder.swift; sourceTree = "<group>"; };
+		ADDCB0662D3ADFDF00E6E7C2 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		ADDCB0682D3ADFFF00E6E7C2 /* ActivityIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityIndicatorView.swift; sourceTree = "<group>"; };
+		ADDCB06A2D3AE0A400E6E7C2 /* ViewDidLoadModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewDidLoadModifier.swift; sourceTree = "<group>"; };
+		ADDCB06F2D3B350E00E6E7C2 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		ADDCB0712D3B352B00E6E7C2 /* MagnitudeBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagnitudeBadge.swift; sourceTree = "<group>"; };
+		ADDCB0732D3B3B5900E6E7C2 /* MagnitudeCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagnitudeCategory.swift; sourceTree = "<group>"; };
+		ADDCB0752D3B3F5B00E6E7C2 /* EarthquakesPinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakesPinView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,6 +187,7 @@
 			files = (
 				AD2844122D3996E5009431F1 /* Factory in Frameworks */,
 				AD1E046A2D39576000E00CFC /* KeychainAccess in Frameworks */,
+				ADDCB06E2D3B24AE00E6E7C2 /* ESPullToRefresh in Frameworks */,
 				AD1E045C2D38D11E00E00CFC /* Dodada in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -144,11 +232,13 @@
 		AD1E042F2D38CF0D00E00CFC /* Earthquakes */ = {
 			isa = PBXGroup;
 			children = (
-				AD2844222D399DC4009431F1 /* Extensions */,
+				ADDCB0312D39C75500E6E7C2 /* Core */,
+				ADDCB01D2D39B4E200E6E7C2 /* Extensions */,
+				AD2844222D399DC4009431F1 /* Support */,
 				AD2844072D398737009431F1 /* Resources */,
 				AD2844042D3986F1009431F1 /* Configurations */,
 				AD1E045E2D38D2D300E00CFC /* Data */,
-				AD1E04742D395B4000E00CFC /* Core */,
+				AD1E04742D395B4000E00CFC /* Domain */,
 				AD1E045D2D38D13700E00CFC /* Delivery */,
 				AD1E04302D38CF0D00E00CFC /* EarthquakesApp.swift */,
 				AD1E04322D38CF0D00E00CFC /* ContentView.swift */,
@@ -194,11 +284,11 @@
 		AD1E045E2D38D2D300E00CFC /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				ADDCB0512D3A3ADF00E6E7C2 /* Network */,
 				AD1E046B2D39592B00E00CFC /* Common */,
 				AD1E04772D395B8F00E00CFC /* Mappers */,
 				AD1E04712D395A9F00E00CFC /* Security */,
-				AD1E046E2D395A3900E00CFC /* Errors */,
-				AD1E04652D39557500E00CFC /* RawData */,
+				AD1E04652D39557500E00CFC /* DataRaw */,
 				AD1E04622D39554B00E00CFC /* Repository */,
 				AD1E045F2D38D2D600E00CFC /* Datasource */,
 			);
@@ -209,6 +299,7 @@
 			isa = PBXGroup;
 			children = (
 				AD1E04602D39553F00E00CFC /* AuthDataSource.swift */,
+				ADDCB0542D3A3B0A00E6E7C2 /* EarthquakeDataSource.swift */,
 			);
 			path = Datasource;
 			sourceTree = "<group>";
@@ -217,16 +308,18 @@
 			isa = PBXGroup;
 			children = (
 				AD1E04632D39555600E00CFC /* AuthRepository.swift */,
+				ADDCB05C2D3A3C7800E6E7C2 /* EarthquakeRepository.swift */,
 			);
 			path = Repository;
 			sourceTree = "<group>";
 		};
-		AD1E04652D39557500E00CFC /* RawData */ = {
+		AD1E04652D39557500E00CFC /* DataRaw */ = {
 			isa = PBXGroup;
 			children = (
 				AD1E04662D39558400E00CFC /* AuthDataRaw.swift */,
+				ADDCB0562D3A3B4C00E6E7C2 /* EarthquakeDataRaw.swift */,
 			);
-			path = RawData;
+			path = DataRaw;
 			sourceTree = "<group>";
 		};
 		AD1E046B2D39592B00E00CFC /* Common */ = {
@@ -253,20 +346,22 @@
 			path = Security;
 			sourceTree = "<group>";
 		};
-		AD1E04742D395B4000E00CFC /* Core */ = {
+		AD1E04742D395B4000E00CFC /* Domain */ = {
 			isa = PBXGroup;
 			children = (
+				AD1E046E2D395A3900E00CFC /* Errors */,
 				AD2844132D3998D7009431F1 /* Validators */,
 				AD1E047B2D395C5D00E00CFC /* UseCase */,
 				AD1E047A2D395C5900E00CFC /* Models */,
 			);
-			path = Core;
+			path = Domain;
 			sourceTree = "<group>";
 		};
 		AD1E04772D395B8F00E00CFC /* Mappers */ = {
 			isa = PBXGroup;
 			children = (
 				AD1E04782D395BB500E00CFC /* AuthMapper.swift */,
+				ADDCB05A2D3A3BD500E6E7C2 /* EarthquakeMapper.swift */,
 			);
 			path = Mappers;
 			sourceTree = "<group>";
@@ -275,6 +370,8 @@
 			isa = PBXGroup;
 			children = (
 				AD1E04752D395B4D00E00CFC /* User.swift */,
+				ADDCB0582D3A3BB900E6E7C2 /* Earthquake.swift */,
+				ADDCB0732D3B3B5900E6E7C2 /* MagnitudeCategory.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -284,6 +381,7 @@
 			children = (
 				AD1E047C2D395FB900E00CFC /* LoginUseCase.swift */,
 				AD1E047E2D39600E00E00CFC /* RegisterUseCase.swift */,
+				ADDCB05E2D3A3CD600E6E7C2 /* GetEarthquakesUseCase.swift */,
 			);
 			path = UseCase;
 			sourceTree = "<group>";
@@ -293,6 +391,7 @@
 			children = (
 				AD1E04812D39806100E00CFC /* LoginView.swift */,
 				AD28440E2D399691009431F1 /* LoginViewModel.swift */,
+				ADDCB0362D39C8E000E6E7C2 /* LoginBuilder.swift */,
 			);
 			path = Auth;
 			sourceTree = "<group>";
@@ -317,8 +416,12 @@
 		AD28440A2D399633009431F1 /* Common */ = {
 			isa = PBXGroup;
 			children = (
-				AD28440C2D399646009431F1 /* ViewModel.swift */,
 				AD2844202D399BDF009431F1 /* AlertMessage.swift */,
+				ADDCB02D2D39C53900E6E7C2 /* CustomTextField.swift */,
+				ADDCB02F2D39C55C00E6E7C2 /* CustomPasswordField.swift */,
+				ADDCB0662D3ADFDF00E6E7C2 /* LoadingView.swift */,
+				ADDCB0682D3ADFFF00E6E7C2 /* ActivityIndicatorView.swift */,
+				ADDCB06A2D3AE0A400E6E7C2 /* ViewDidLoadModifier.swift */,
 			);
 			path = Common;
 			sourceTree = "<group>";
@@ -326,7 +429,13 @@
 		AD28440B2D39963A009431F1 /* Scenes */ = {
 			isa = PBXGroup;
 			children = (
+				ADDCB0452D3A120200E6E7C2 /* Profile */,
+				ADDCB0422D3A119D00E6E7C2 /* EarthquakesDetail */,
+				ADDCB03F2D3A118100E6E7C2 /* Register */,
+				ADDCB03C2D3A117200E6E7C2 /* MainView */,
+				ADDCB0392D39C9F100E6E7C2 /* Home */,
 				AD1E04802D39800A00E00CFC /* Auth */,
+				ADDCB0342D39C8B600E6E7C2 /* AppCoordinator.swift */,
 			);
 			path = Scenes;
 			sourceTree = "<group>";
@@ -339,16 +448,110 @@
 				AD28441A2D39998C009431F1 /* EmailValidator.swift */,
 				AD28441C2D3999AB009431F1 /* PasswordValidator.swift */,
 				AD28441E2D3999B9009431F1 /* NameValidator.swift */,
+				ADDCB04B2D3A22F300E6E7C2 /* EmptyValidation.swift */,
 			);
 			path = Validators;
 			sourceTree = "<group>";
 		};
-		AD2844222D399DC4009431F1 /* Extensions */ = {
+		AD2844222D399DC4009431F1 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB0482D3A1D3D00E6E7C2 /* Modifiers */,
+				ADDCB00C2D39B3A900E6E7C2 /* ActivityIndicator.swift */,
+				ADDCB0102D39B3A900E6E7C2 /* Bindable.swift */,
+				ADDCB0092D39B3A900E6E7C2 /* CancelBag.swift */,
+				ADDCB00B2D39B3A900E6E7C2 /* ErrorTracker.swift */,
+				ADDCB00A2D39B3A900E6E7C2 /* GenericSubscriber.swift */,
+				ADDCB0082D39B3A900E6E7C2 /* LoadingState.swift */,
+				ADDCB0112D39B3A900E6E7C2 /* PagingInfo.swift */,
+				ADDCB0072D39B3A900E6E7C2 /* ViewModel.swift */,
+				ADDCB00D2D39B3A900E6E7C2 /* ViewModel+FetchItem.swift */,
+				ADDCB00E2D39B3A900E6E7C2 /* ViewModel+FetchList.swift */,
+				ADDCB00F2D39B3A900E6E7C2 /* ViewModel+FetchPage.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		ADDCB01D2D39B4E200E6E7C2 /* Extensions */ = {
 			isa = PBXGroup;
 			children = (
 				AD2844232D399DCE009431F1 /* Driver.swift */,
+				ADDCB01E2D39B50200E6E7C2 /* Observable.swift */,
+				ADDCB0202D39B52C00E6E7C2 /* Publisher.swift */,
 			);
 			path = Extensions;
+			sourceTree = "<group>";
+		};
+		ADDCB0312D39C75500E6E7C2 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB0322D39C75F00E6E7C2 /* DI.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		ADDCB0392D39C9F100E6E7C2 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB03A2D39C9FB00E6E7C2 /* HomeView.swift */,
+				ADDCB0602D3AD56300E6E7C2 /* HomeViewModel.swift */,
+				ADDCB0622D3ADBD800E6E7C2 /* EarthquakeCardView.swift */,
+				ADDCB0642D3ADD8F00E6E7C2 /* HomeBuilder.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		ADDCB03C2D3A117200E6E7C2 /* MainView */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB03D2D3A117A00E6E7C2 /* MainView.swift */,
+			);
+			path = MainView;
+			sourceTree = "<group>";
+		};
+		ADDCB03F2D3A118100E6E7C2 /* Register */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB0402D3A118F00E6E7C2 /* RegisterView.swift */,
+				ADDCB04D2D3A2AFF00E6E7C2 /* RegisterViewModel.swift */,
+				ADDCB04F2D3A2DF400E6E7C2 /* RegisterBuilder.swift */,
+			);
+			path = Register;
+			sourceTree = "<group>";
+		};
+		ADDCB0422D3A119D00E6E7C2 /* EarthquakesDetail */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB0432D3A11B100E6E7C2 /* EarthquakesDetailView.swift */,
+				ADDCB06F2D3B350E00E6E7C2 /* MapView.swift */,
+				ADDCB0712D3B352B00E6E7C2 /* MagnitudeBadge.swift */,
+				ADDCB0752D3B3F5B00E6E7C2 /* EarthquakesPinView.swift */,
+			);
+			path = EarthquakesDetail;
+			sourceTree = "<group>";
+		};
+		ADDCB0452D3A120200E6E7C2 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB0462D3A121000E6E7C2 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		ADDCB0482D3A1D3D00E6E7C2 /* Modifiers */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB0492D3A1D5200E6E7C2 /* NavigationBarModifier.swift */,
+			);
+			path = Modifiers;
+			sourceTree = "<group>";
+		};
+		ADDCB0512D3A3ADF00E6E7C2 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB0522D3A3AEB00E6E7C2 /* ApiClient.swift */,
+			);
+			path = Network;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -371,6 +574,7 @@
 				AD1E045B2D38D11E00E00CFC /* Dodada */,
 				AD1E04692D39576000E00CFC /* KeychainAccess */,
 				AD2844112D3996E5009431F1 /* Factory */,
+				ADDCB06D2D3B24AE00E6E7C2 /* ESPullToRefresh */,
 			);
 			productName = Earthquakes;
 			productReference = AD1E042D2D38CF0D00E00CFC /* Earthquakes.app */;
@@ -448,6 +652,7 @@
 				AD1E045A2D38D11E00E00CFC /* XCRemoteSwiftPackageReference "ios-dodada" */,
 				AD1E04682D39576000E00CFC /* XCRemoteSwiftPackageReference "KeychainAccess" */,
 				AD2844102D3996E5009431F1 /* XCRemoteSwiftPackageReference "Factory" */,
+				ADDCB06C2D3B24AE00E6E7C2 /* XCRemoteSwiftPackageReference "pull-to-refresh" */,
 			);
 			productRefGroup = AD1E042E2D38CF0D00E00CFC /* Products */;
 			projectDirPath = "";
@@ -492,28 +697,71 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ADDCB0412D3A118F00E6E7C2 /* RegisterView.swift in Sources */,
+				ADDCB0212D39B52C00E6E7C2 /* Publisher.swift in Sources */,
+				ADDCB03E2D3A117B00E6E7C2 /* MainView.swift in Sources */,
+				ADDCB0222D39B69600E6E7C2 /* ErrorTracker.swift in Sources */,
+				ADDCB0232D39B69600E6E7C2 /* LoadingState.swift in Sources */,
+				ADDCB0242D39B69600E6E7C2 /* ViewModel+FetchList.swift in Sources */,
+				ADDCB0252D39B69600E6E7C2 /* ViewModel.swift in Sources */,
+				ADDCB0702D3B350E00E6E7C2 /* MapView.swift in Sources */,
+				ADDCB0262D39B69600E6E7C2 /* CancelBag.swift in Sources */,
+				ADDCB0272D39B69600E6E7C2 /* PagingInfo.swift in Sources */,
+				ADDCB0532D3A3AEB00E6E7C2 /* ApiClient.swift in Sources */,
+				ADDCB0282D39B69600E6E7C2 /* ViewModel+FetchPage.swift in Sources */,
+				ADDCB02E2D39C53900E6E7C2 /* CustomTextField.swift in Sources */,
+				ADDCB0292D39B69600E6E7C2 /* ViewModel+FetchItem.swift in Sources */,
+				ADDCB02A2D39B69600E6E7C2 /* GenericSubscriber.swift in Sources */,
+				ADDCB02B2D39B69600E6E7C2 /* ActivityIndicator.swift in Sources */,
+				ADDCB03B2D39C9FB00E6E7C2 /* HomeView.swift in Sources */,
+				ADDCB02C2D39B69600E6E7C2 /* Bindable.swift in Sources */,
+				ADDCB0502D3A2DF400E6E7C2 /* RegisterBuilder.swift in Sources */,
+				ADDCB04A2D3A1D5200E6E7C2 /* NavigationBarModifier.swift in Sources */,
 				AD2844062D39870D009431F1 /* EarthquakesTheme.swift in Sources */,
 				AD1E047D2D395FB900E00CFC /* LoginUseCase.swift in Sources */,
+				ADDCB04E2D3A2AFF00E6E7C2 /* RegisterViewModel.swift in Sources */,
+				ADDCB0352D39C8B600E6E7C2 /* AppCoordinator.swift in Sources */,
 				AD1E04612D39554000E00CFC /* AuthDataSource.swift in Sources */,
 				AD1E04642D39555600E00CFC /* AuthRepository.swift in Sources */,
 				AD2844212D399BDF009431F1 /* AlertMessage.swift in Sources */,
 				AD28440F2D399691009431F1 /* LoginViewModel.swift in Sources */,
 				AD1E046D2D39593C00E00CFC /* UserDefaultsManager.swift in Sources */,
 				AD1E04672D39558400E00CFC /* AuthDataRaw.swift in Sources */,
+				ADDCB05B2D3A3BD500E6E7C2 /* EarthquakeMapper.swift in Sources */,
+				ADDCB0762D3B3F5B00E6E7C2 /* EarthquakesPinView.swift in Sources */,
 				AD28441D2D3999AB009431F1 /* PasswordValidator.swift in Sources */,
+				ADDCB0722D3B352B00E6E7C2 /* MagnitudeBadge.swift in Sources */,
+				ADDCB0442D3A11B100E6E7C2 /* EarthquakesDetailView.swift in Sources */,
 				AD2844192D39996C009431F1 /* ValidationError.swift in Sources */,
 				AD28441F2D3999B9009431F1 /* NameValidator.swift in Sources */,
+				ADDCB0652D3ADD8F00E6E7C2 /* HomeBuilder.swift in Sources */,
+				ADDCB0572D3A3B4C00E6E7C2 /* EarthquakeDataRaw.swift in Sources */,
+				ADDCB0632D3ADBD800E6E7C2 /* EarthquakeCardView.swift in Sources */,
 				AD1E04792D395BB500E00CFC /* AuthMapper.swift in Sources */,
 				AD1E047F2D39600E00E00CFC /* RegisterUseCase.swift in Sources */,
+				ADDCB0592D3A3BB900E6E7C2 /* Earthquake.swift in Sources */,
 				AD2844242D399DCE009431F1 /* Driver.swift in Sources */,
+				ADDCB04C2D3A22F300E6E7C2 /* EmptyValidation.swift in Sources */,
 				AD1E04332D38CF0D00E00CFC /* ContentView.swift in Sources */,
+				ADDCB06B2D3AE0A400E6E7C2 /* ViewDidLoadModifier.swift in Sources */,
 				AD1E04762D395B4D00E00CFC /* User.swift in Sources */,
 				AD2844172D39994F009431F1 /* ValidationResult.swift in Sources */,
-				AD28440D2D399646009431F1 /* ViewModel.swift in Sources */,
+				ADDCB05D2D3A3C7800E6E7C2 /* EarthquakeRepository.swift in Sources */,
 				AD1E04312D38CF0D00E00CFC /* EarthquakesApp.swift in Sources */,
+				ADDCB05F2D3A3CD600E6E7C2 /* GetEarthquakesUseCase.swift in Sources */,
 				AD1E04822D39806100E00CFC /* LoginView.swift in Sources */,
+				ADDCB0742D3B3B5900E6E7C2 /* MagnitudeCategory.swift in Sources */,
+				ADDCB0472D3A121000E6E7C2 /* ProfileView.swift in Sources */,
 				AD28441B2D39998C009431F1 /* EmailValidator.swift in Sources */,
+				ADDCB0612D3AD56300E6E7C2 /* HomeViewModel.swift in Sources */,
 				AD1E04702D395A4500E00CFC /* AuthError.swift in Sources */,
+				ADDCB0692D3ADFFF00E6E7C2 /* ActivityIndicatorView.swift in Sources */,
+				ADDCB0672D3ADFDF00E6E7C2 /* LoadingView.swift in Sources */,
+				ADDCB0302D39C55C00E6E7C2 /* CustomPasswordField.swift in Sources */,
+				ADDCB01F2D39B50200E6E7C2 /* Observable.swift in Sources */,
+				ADDCB0372D39C8E000E6E7C2 /* LoginBuilder.swift in Sources */,
+				ADDCB0552D3A3B0A00E6E7C2 /* EarthquakeDataSource.swift in Sources */,
+				ADDCB0332D39C75F00E6E7C2 /* DI.swift in Sources */,
 				AD1E04732D395AAF00E00CFC /* KeychainManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -870,6 +1118,14 @@
 				minimumVersion = 2.4.3;
 			};
 		};
+		ADDCB06C2D3B24AE00E6E7C2 /* XCRemoteSwiftPackageReference "pull-to-refresh" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/eggswift/pull-to-refresh";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9.3;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -887,6 +1143,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = AD2844102D3996E5009431F1 /* XCRemoteSwiftPackageReference "Factory" */;
 			productName = Factory;
+		};
+		ADDCB06D2D3B24AE00E6E7C2 /* ESPullToRefresh */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ADDCB06C2D3B24AE00E6E7C2 /* XCRemoteSwiftPackageReference "pull-to-refresh" */;
+			productName = ESPullToRefresh;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

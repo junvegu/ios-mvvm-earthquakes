@@ -24,7 +24,10 @@ class AuthRepositoryImpl: AuthRepository {
         do {
             let existingUser = try await dataSource.getUser(email: user.email)
             if existingUser != nil {
-                throw AuthError.userAlreadyExists
+                throw AuthError.userAlreadyExists.asNSError
+            } else {
+                let dataRaw = AuthMapper.mapToData(user, password: password)
+                try await dataSource.saveUser(dataRaw)
             }
         } catch AuthError.userNotFound {
             let dataRaw = AuthMapper.mapToData(user, password: password)
@@ -34,11 +37,11 @@ class AuthRepositoryImpl: AuthRepository {
 
     func login(email: String, password: String) async throws -> User {
         guard let storedUser = try await dataSource.getUser(email: email) else {
-            throw AuthError.userNotFound
+            throw AuthError.userNotFound.asNSError
         }
 
         guard storedUser.password == password else {
-            throw AuthError.invalidCredentials
+            throw AuthError.invalidCredentials.asNSError
         }
 
         let user = AuthMapper.mapToDomain(storedUser)

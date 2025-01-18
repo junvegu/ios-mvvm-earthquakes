@@ -12,8 +12,9 @@ import Dodada
 struct CustomPasswordField: View {
     let label: String
     @Binding var text: String
+    var errorMessage: String? // ✅ Error message support
     @State private var isPasswordVisible: Bool = false
-
+    
     var body: some View {
         VStack(alignment: .leading, spacing: .xSmall) {
             Text(label)
@@ -37,6 +38,13 @@ struct CustomPasswordField: View {
             .padding()
             .background(Color(.systemGray6))
             .cornerRadius(.small)
+            
+            if let errorMessage = errorMessage, !errorMessage.isEmpty {
+                Text(errorMessage)
+                    .foregroundColor(.red)
+                    .font(.caption)
+                    .padding(.top, 4)
+            }
         }
     }
 }

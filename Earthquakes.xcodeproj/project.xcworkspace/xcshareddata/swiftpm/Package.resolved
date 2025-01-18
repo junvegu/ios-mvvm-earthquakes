@@ -1,5 +1,5 @@
 {
-  "originHash" : "0df3076338b42dcf5f1168080ebc2b3dc8f29e23960626bbefbaaf7ace539f0d",
+  "originHash" : "596a791c7ae6e75e3e5dce033015cebd3644386e75a9dd8f1b97630990af3475",
   "pins" : [
     {
       "identity" : "factory",
@@ -26,6 +26,15 @@
       "state" : {
         "branch" : "master",
         "revision" : "e0c7eebc5a4465a3c4680764f26b7a61f567cdaf"
+      }
+    },
+    {
+      "identity" : "pull-to-refresh",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/eggswift/pull-to-refresh",
+      "state" : {
+        "revision" : "a858aaeb44abc6428af916e8496429d244fac053",
+        "version" : "2.9.3"
       }
     }
   ],

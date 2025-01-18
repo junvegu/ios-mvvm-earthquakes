@@ -6,30 +6,30 @@
 //
 
 import Foundation
+import Combine
 
 protocol RegisterUseCase {
-    func execute(
-        email: String,
-        firstName: String,
-        lastName: String,
-        password: String
-    ) async throws
+    func execute(user: User, password: String) -> AnyPublisher<Void, Error>
 }
 
 class RegisterUseCaseDefault: RegisterUseCase {
-    private let repository: AuthRepository
-    
-    init(repository: AuthRepository) {
-        self.repository = repository
+    private let authRepository: AuthRepository
+
+    init(authRepository: AuthRepository) {
+        self.authRepository = authRepository
     }
-    
-    func execute(
-        email: String,
-        firstName: String,
-        lastName: String,
-        password: String
-    ) async throws {
-        let user = User(email: email, firstName: firstName, lastName: lastName)
-        try await repository.register(user: user, password: password)
+
+    func execute(user: User, password: String) -> AnyPublisher<Void, Error> {
+        return Future<Void, Error> { promise in
+            Task {
+                do {
+                    try await self.authRepository.register(user: user, password: password)
+                    promise(.success(()))
+                } catch {
+                    promise(.failure(error))
+                }
+            }
+        }
+        .eraseToAnyPublisher()
     }
 }
