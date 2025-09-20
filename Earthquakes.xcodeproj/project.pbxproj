@@ -30,7 +30,6 @@
 		AD2844062D39870D009431F1 /* EarthquakesTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2844052D39870D009431F1 /* EarthquakesTheme.swift */; };
 		AD2844092D398763009431F1 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AD2844082D398763009431F1 /* Colors.xcassets */; };
 		AD28440F2D399691009431F1 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD28440E2D399691009431F1 /* LoginViewModel.swift */; };
-		AD2844122D3996E5009431F1 /* Factory in Frameworks */ = {isa = PBXBuildFile; productRef = AD2844112D3996E5009431F1 /* Factory */; };
 		AD2844172D39994F009431F1 /* ValidationResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2844162D39994F009431F1 /* ValidationResult.swift */; };
 		AD2844192D39996C009431F1 /* ValidationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2844182D39996C009431F1 /* ValidationError.swift */; };
 		AD28441B2D39998C009431F1 /* EmailValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD28441A2D39998C009431F1 /* EmailValidator.swift */; };
@@ -84,6 +83,8 @@
 		ADDCB0742D3B3B5900E6E7C2 /* MagnitudeCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0732D3B3B5900E6E7C2 /* MagnitudeCategory.swift */; };
 		ADDCB0762D3B3F5B00E6E7C2 /* EarthquakesPinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0752D3B3F5B00E6E7C2 /* EarthquakesPinView.swift */; };
 		ADDCB0782D3B435B00E6E7C2 /* CustomDatePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB0772D3B435B00E6E7C2 /* CustomDatePicker.swift */; };
+		ADDCB07B2D3B59E400E6E7C2 /* MockEarthquakeDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB07A2D3B59E400E6E7C2 /* MockEarthquakeDataSource.swift */; };
+		ADDCB07D2D3B5A0000E6E7C2 /* EarthquakeRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDCB07C2D3B5A0000E6E7C2 /* EarthquakeRepositoryTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -180,6 +181,8 @@
 		ADDCB0732D3B3B5900E6E7C2 /* MagnitudeCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagnitudeCategory.swift; sourceTree = "<group>"; };
 		ADDCB0752D3B3F5B00E6E7C2 /* EarthquakesPinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakesPinView.swift; sourceTree = "<group>"; };
 		ADDCB0772D3B435B00E6E7C2 /* CustomDatePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDatePicker.swift; sourceTree = "<group>"; };
+		ADDCB07A2D3B59E400E6E7C2 /* MockEarthquakeDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockEarthquakeDataSource.swift; sourceTree = "<group>"; };
+		ADDCB07C2D3B5A0000E6E7C2 /* EarthquakeRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeRepositoryTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -187,7 +190,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AD2844122D3996E5009431F1 /* Factory in Frameworks */,
 				AD1E046A2D39576000E00CFC /* KeychainAccess in Frameworks */,
 				ADDCB06E2D3B24AE00E6E7C2 /* ESPullToRefresh in Frameworks */,
 				AD1E045C2D38D11E00E00CFC /* Dodada in Frameworks */,
@@ -260,7 +262,9 @@
 		AD1E04402D38CF0F00E00CFC /* EarthquakesTests */ = {
 			isa = PBXGroup;
 			children = (
+				ADDCB0792D3B59D300E6E7C2 /* Mocks */,
 				AD1E04412D38CF0F00E00CFC /* EarthquakesTests.swift */,
+				ADDCB07C2D3B5A0000E6E7C2 /* EarthquakeRepositoryTests.swift */,
 			);
 			path = EarthquakesTests;
 			sourceTree = "<group>";
@@ -557,6 +561,14 @@
 			path = Network;
 			sourceTree = "<group>";
 		};
+		ADDCB0792D3B59D300E6E7C2 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				ADDCB07A2D3B59E400E6E7C2 /* MockEarthquakeDataSource.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -576,7 +588,6 @@
 			packageProductDependencies = (
 				AD1E045B2D38D11E00E00CFC /* Dodada */,
 				AD1E04692D39576000E00CFC /* KeychainAccess */,
-				AD2844112D3996E5009431F1 /* Factory */,
 				ADDCB06D2D3B24AE00E6E7C2 /* ESPullToRefresh */,
 			);
 			productName = Earthquakes;
@@ -654,8 +665,8 @@
 			packageReferences = (
 				AD1E045A2D38D11E00E00CFC /* XCRemoteSwiftPackageReference "ios-dodada" */,
 				AD1E04682D39576000E00CFC /* XCRemoteSwiftPackageReference "KeychainAccess" */,
-				AD2844102D3996E5009431F1 /* XCRemoteSwiftPackageReference "Factory" */,
 				ADDCB06C2D3B24AE00E6E7C2 /* XCRemoteSwiftPackageReference "pull-to-refresh" */,
+				AD3380AB2D890CE7006DC285 /* XCRemoteSwiftPackageReference "xcstrings-tool-plugin" */,
 			);
 			productRefGroup = AD1E042E2D38CF0D00E00CFC /* Products */;
 			projectDirPath = "";
@@ -774,7 +785,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ADDCB07D2D3B5A0000E6E7C2 /* EarthquakeRepositoryTests.swift in Sources */,
 				AD1E04422D38CF0F00E00CFC /* EarthquakesTests.swift in Sources */,
+				ADDCB07B2D3B59E400E6E7C2 /* MockEarthquakeDataSource.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1114,12 +1127,12 @@
 				kind = branch;
 			};
 		};
-		AD2844102D3996E5009431F1 /* XCRemoteSwiftPackageReference "Factory" */ = {
+		AD3380AB2D890CE7006DC285 /* XCRemoteSwiftPackageReference "xcstrings-tool-plugin" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/hmlongco/Factory";
+			repositoryURL = "https://github.com/liamnichols/xcstrings-tool-plugin.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.4.3;
+				minimumVersion = 1.0.0;
 			};
 		};
 		ADDCB06C2D3B24AE00E6E7C2 /* XCRemoteSwiftPackageReference "pull-to-refresh" */ = {
@@ -1142,11 +1155,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = AD1E04682D39576000E00CFC /* XCRemoteSwiftPackageReference "KeychainAccess" */;
 			productName = KeychainAccess;
-		};
-		AD2844112D3996E5009431F1 /* Factory */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = AD2844102D3996E5009431F1 /* XCRemoteSwiftPackageReference "Factory" */;
-			productName = Factory;
 		};
 		ADDCB06D2D3B24AE00E6E7C2 /* ESPullToRefresh */ = {
 			isa = XCSwiftPackageProductDependency;

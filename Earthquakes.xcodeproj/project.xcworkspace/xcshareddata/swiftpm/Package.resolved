@@ -1,15 +1,6 @@
 {
-  "originHash" : "596a791c7ae6e75e3e5dce033015cebd3644386e75a9dd8f1b97630990af3475",
+  "originHash" : "3d2c853fe852f82930300c3c8fff95274aaf638bce2ad7653248c59bc74ab167",
   "pins" : [
-    {
-      "identity" : "factory",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/hmlongco/Factory",
-      "state" : {
-        "revision" : "fb04a8918848e413d3921d346a23bae7f81088d9",
-        "version" : "2.4.3"
-      }
-    },
     {
       "identity" : "ios-dodada",
       "kind" : "remoteSourceControl",
@@ -35,6 +26,15 @@
       "state" : {
         "revision" : "a858aaeb44abc6428af916e8496429d244fac053",
         "version" : "2.9.3"
+      }
+    },
+    {
+      "identity" : "xcstrings-tool-plugin",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/liamnichols/xcstrings-tool-plugin.git",
+      "state" : {
+        "revision" : "448890f1c47c0d70b6e539341f623c33bd1385af",
+        "version" : "1.0.0"
       }
     }
   ],
